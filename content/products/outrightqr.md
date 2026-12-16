@@ -1,23 +1,23 @@
 ---
 title: "Outright QR"
-description: "QR codes for print: free static codes made in the browser, and dynamic codes that can be pointed somewhere new after printing."
+description: "QR codes that stay yours: free static codes that never expire, and editable ones that don't go dark if you stop paying."
 weight: 2
 ---
 
-Outright QR makes QR codes for print. Static codes are free and need no
-account. They are made in the browser, hold the link itself, and never expire.
-There are seven kinds (a website, a contact card, a Wi-Fi network, plain text,
-an email, a text message or a phone number), with a choice of styles, colours
-and logos, and SVG, PDF, EPS and PNG downloads.
+Outright QR makes QR codes that stay yours. Many generators make dynamic codes
+by default without saying so, then switch them off when a trial ends or a
+payment stops. The code still scans, but it lands on the generator's page
+instead of yours.
 
-Dynamic codes hold a short link instead, so a printed code can be pointed
-somewhere new without reprinting. Scans are counted by day and kind of device,
-with no cookies and no stored IP addresses. Every destination is checked
-against malware and phishing lists daily. If the subscription lapses, a scan
-still reaches a page with a one-tap link to where the code pointed.
+Most codes only ever point to one place, and a static code does that for free.
+Outright QR's generator makes them in the browser, with no account. The link is
+in the pattern itself, so the code works for as long as the print lasts,
+whatever happens to us.
 
-Dynamic codes are one plan: $6 a month or $60 a year, for up to 100 codes with
-unlimited scans. There is no trial; a payment is refunded in full if asked for
-within 30 days.
+For codes that need to change after printing, like a menu, a sign or a flyer,
+there is one plan: $6 a month or $60 a year for up to 100 codes, with scan
+counts that don't track anyone. If the plan lapses, printed codes don't go
+dark; a scan still gets a one-tap link to where it was going. No trial, and a
+full refund within 30 days.
 
-At [outrightqr.com](https://outrightqr.com).
+Make a free code at [outrightqr.com](https://outrightqr.com).

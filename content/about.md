@@ -8,7 +8,7 @@ Adam Hutson. It builds and operates its own web applications.
 
 Its first product is [Track My Job](/products/trackmyjob/), a job-search
 tracker, live since July 2026. The second is
-[Outright QR](/products/outrightqr/), which makes QR codes for print.
+[Outright QR](/products/outrightqr/), which makes QR codes that stay yours.
 
 ## Contact
 
