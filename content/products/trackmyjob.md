@@ -1,6 +1,7 @@
 ---
 title: "Track My Job"
 description: "A job-search tracker that pulls listings from company ATS feeds and follows each application through to a decision."
+weight: 1
 aliases:
   - /projects/trackmyjob/
 ---
