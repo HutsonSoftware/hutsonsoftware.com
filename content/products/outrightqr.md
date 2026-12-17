@@ -1,6 +1,6 @@
 ---
 title: "Outright QR"
-description: "Free, print-ready QR codes in your colours and with your logo, plus codes you can change after they're printed."
+description: "Free, print-ready QR codes in your colors and with your logo, plus codes you can change after they're printed."
 weight: 2
 ---
 
@@ -9,7 +9,7 @@ card, a sign in the window, the Wi-Fi details by the register.
 
 Making one is free, with nothing to sign up for. Choose what the code does:
 open a website, save your contact details, join your Wi-Fi, or start a call, a
-text or an email. Style it in your colours, add your logo, and download it as
+text or an email. Style it in your colors, add your logo, and download it as
 SVG, PDF or EPS that stays sharp at any size. Each code shows the smallest size
 it can be printed and still scan, so the one on your business card comes out
 big enough to read. It's made in your browser, and it works for as long as the
