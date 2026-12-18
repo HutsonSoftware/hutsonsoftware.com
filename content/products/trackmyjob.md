@@ -11,6 +11,6 @@ Track My Job aggregates job listings from company applicant tracking systems
 status. It logs interviews and compensation events as they happen, and reports
 response rates per resume version.
 
-There is a free tier. Pro is $8 a month or $60 a year, with a 14-day trial.
+There is a free tier. Pro is $4 a month or $30 a year, with a 14-day trial.
 
-Live since July 2026 at [trackmyjob.app](https://trackmyjob.app).
+Try it at [trackmyjob.app](https://trackmyjob.app).
